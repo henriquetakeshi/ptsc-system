@@ -1,5 +1,9 @@
 # PTSC Scheduling · Joyful Village
 
+## Deploy automático pela main — 03/12/2026
+
+O solicitante autorizou conectar o repositório privado henriquetakeshi/ptsc-system ao projeto Vercel existente joyful-village-ptsc-system. A política versionada permite deployments Git somente da main; develop e outras branches continuam para sincronização e testes locais, sem Preview automático. Merge ou push direto em main dispara npm run check, que verifica tipos, lint, testes e build antes da publicação. Em falha, a versão anterior continua no domínio. Projeto/equipe, variáveis, dados, cron, integrações e DNS devem ser preservados. A autorização substitui a etapa anterior limitada à CLI; CLI continua disponível para manutenção/recuperação autorizadas. Ver docs/github-workflow.md e .tmp/vercel-git para a conferência da vinculação e do pipeline.
+
 ## GitHub e duas máquinas — 03/12/2026
 
 Repositório privado https://github.com/henriquetakeshi/ptsc-system criado e enviado nas branches main e develop. Código e integrações da aplicação publicados foram preservados; novos scripts portáteis de desenvolvimento limpam credenciais, usam Node 22 e mantêm dados demonstrativos. next-env.d.ts é gerado localmente, com typegen antes do tsc. O histórico começa no snapshot restaurado auditado; o git-original do backup não continha objetos utilizáveis e não foi importado. Arquivos privados/credenciais, builds, dependências e evidências não foram enviados.
