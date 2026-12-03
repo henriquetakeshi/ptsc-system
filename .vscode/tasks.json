@@ -1,0 +1,50 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "PTSC: desenvolvimento local seguro",
+      "type": "process",
+      "command": "node",
+      "args": [
+        "scripts/local.mjs",
+        "dev"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "PTSC: testes locais seguros",
+      "type": "process",
+      "command": "node",
+      "args": [
+        "scripts/local.mjs",
+        "test"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "PTSC: build local seguro",
+      "type": "process",
+      "command": "node",
+      "args": [
+        "scripts/local.mjs",
+        "build"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}

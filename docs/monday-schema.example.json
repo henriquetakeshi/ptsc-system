@@ -1,0 +1,25 @@
+{
+  "ptscsBoard": "REPLACE_WITH_PTSC_BOARD_ID",
+  "teachersBoard": "REPLACE_WITH_TEACHERS_BOARD_ID",
+  "availabilityBoard": "REPLACE_WITH_AVAILABILITY_BOARD_ID",
+  "coTeachingRules": [
+    { "key": "park-way-mwa-wc-cathy-2026", "boardId": "REPLACE_PARK_WAY_MWA", "groupId": "REPLACE_WC_CATHY_GROUP_ID", "date": "2026-12-04", "primaryTeacherId": "REPLACE_JULIA_RACHID_ID", "secondaryTeacherId": "REPLACE_CLARA_RIBEIRO_ID", "jointOnly": true }
+  ],
+  "studentBoards": [
+    { "id": "REPLACE_PARK_WAY_MWM", "campus": "Park Way", "session": "MWM" },
+    { "id": "REPLACE_PARK_WAY_MWA", "campus": "Park Way", "session": "MWA" },
+    { "id": "REPLACE_PARK_WAY_TTHM", "campus": "Park Way", "session": "TTHM" },
+    { "id": "REPLACE_PARK_WAY_TTHA", "campus": "Park Way", "session": "TTHA" },
+    { "id": "REPLACE_IATE_MWM", "campus": "IATE", "session": "MWM" },
+    { "id": "REPLACE_IATE_MWA", "campus": "IATE", "session": "MWA" },
+    { "id": "REPLACE_IATE_TTHM", "campus": "IATE", "session": "TTHM" },
+    { "id": "REPLACE_IATE_TTHA", "campus": "IATE", "session": "TTHA" }
+  ],
+  "groups": { "MWM": "REPLACE_GROUP_MWM", "MWA": "REPLACE_GROUP_MWA", "TTHM": "REPLACE_GROUP_TTHM", "TTHA": "REPLACE_GROUP_TTHA" },
+  "student": { "teacherId": "REPLACE_TEACHER_LINK_COLUMN", "guardianEmails": "REPLACE_GUARDIAN_EMAILS_COLUMN" },
+  "teacher": { "email": "REPLACE_EMAIL_COLUMN", "phone": "REPLACE_PHONE_COLUMN", "whatsappConsent": "REPLACE_CONSENT_COLUMN" },
+  "availability": { "teacherName": "$name", "inPersonAvailability": "REPLACE_IN_PERSON_DROPDOWN_COLUMN", "inPersonObservations": "REPLACE_IN_PERSON_OBSERVATIONS_COLUMN", "onlineAvailability": "REPLACE_ONLINE_DROPDOWN_COLUMN", "onlineObservations": "REPLACE_ONLINE_OBSERVATIONS_COLUMN", "phone": "REPLACE_AVAILABILITY_PHONE_COLUMN", "email": "REPLACE_AVAILABILITY_EMAIL_COLUMN" },
+  "availabilitySchedule": { "dates": ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"], "slotMinutes": 15, "gapMinutes": 5 },
+  "meeting": { "student": "REPLACE_STUDENT_COLUMN", "teacher": "REPLACE_TEACHER_COLUMN", "parent": "REPLACE_PARENT_COLUMN", "session": "REPLACE_SESSION_COLUMN", "date": "REPLACE_DATE_COLUMN", "time": "REPLACE_TIME_COLUMN", "timeText": "REPLACE_PTSC_TIME_TEXT_COLUMN", "format": "REPLACE_FORMAT_COLUMN", "phone": "REPLACE_PHONE_COLUMN", "email": "REPLACE_EMAIL_COLUMN", "meetUrl": "REPLACE_MEETING_LINK_COLUMN" },
+  "recordColumns": ["REPLACE_RECORD_01", "REPLACE_RECORD_02", "REPLACE_RECORD_03", "REPLACE_RECORD_04", "REPLACE_RECORD_05", "REPLACE_RECORD_06", "REPLACE_RECORD_07", "REPLACE_RECORD_08", "REPLACE_RECORD_09", "REPLACE_RECORD_10", "REPLACE_RECORD_11", "REPLACE_RECORD_12", "REPLACE_RECORD_13", "REPLACE_RECORD_14", "REPLACE_RECORD_15", "REPLACE_RECORD_16"]
+}

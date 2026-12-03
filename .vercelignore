@@ -1,0 +1,24 @@
+# Secrets are configured in the Vercel environment, never uploaded as files.
+.env*
+.tmp/
+.agents/
+.codex/
+.git/
+.vercel/
+.vscode/
+node_modules/
+.next/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+*.log
+
+# Only the test schema and imported logo are build inputs from docs.
+docs/*
+!docs/monday-schema.example.json
+!docs/references
+docs/references/*
+!docs/references/jv_logo_red_purple_yellow-removebg-preview.png
+AGENTS.md
+PROMPT_CODEX_PTSC_JOYFUL_VILLAGE.md

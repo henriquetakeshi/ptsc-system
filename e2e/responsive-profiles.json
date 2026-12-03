@@ -1,0 +1,11 @@
+[
+  { "name": "chromium-desktop", "browser": "chromium", "device": "Desktop Chrome", "width": 1280, "height": 900 },
+  { "name": "chromium-compact", "browser": "chromium", "device": "iPhone SE", "width": 320, "height": 740 },
+  { "name": "chromium-mobile", "browser": "chromium", "device": "iPhone 13", "width": 390, "height": 844 },
+  { "name": "chromium-mobile-landscape", "browser": "chromium", "device": "iPhone 13 landscape", "width": 844, "height": 390 },
+  { "name": "chromium-tablet", "browser": "chromium", "device": "iPad (gen 7)", "width": 768, "height": 1024 },
+  { "name": "chromium-tablet-landscape", "browser": "chromium", "device": "iPad (gen 7) landscape", "width": 1024, "height": 768 },
+  { "name": "webkit-desktop", "browser": "webkit", "device": "Desktop Safari", "width": 1280, "height": 900 },
+  { "name": "webkit-mobile", "browser": "webkit", "device": "iPhone 13", "width": 390, "height": 844 },
+  { "name": "webkit-tablet", "browser": "webkit", "device": "iPad (gen 7)", "width": 768, "height": 1024 }
+]

@@ -1,0 +1,301 @@
+{
+  "reviewedOn": "2026-11-25",
+  "apiVersion": "2026-10",
+  "boards": {
+    "ptsc": "18439565900",
+    "availability": "18439558509",
+    "employees": "8419642107",
+    "currentEmployeesGroup": "topics",
+    "notifications": "18441443981"
+  },
+  "studentBoards": [
+    {
+      "id": "8246754897",
+      "campus": "Park Way",
+      "session": "MWM",
+      "student": {
+        "teacherId": "status",
+        "guardianEmails": "email_mm16a2r1"
+      },
+      "teacherBindings": {
+        "Tainá": "12833463365",
+        "Ana 2": "8437235413",
+        "Scott": "external:scott-galles",
+        "LetÍcia": "8437235492",
+        "Júlia": "11258412386",
+        "Giovana": "8437235449",
+        "Pedro": "11875525583",
+        "JJ": "12854847848"
+      }
+    },
+    {
+      "id": "8247126141",
+      "campus": "Park Way",
+      "session": "MWA",
+      "student": {
+        "teacherId": "status",
+        "guardianEmails": "text_mm16yym9"
+      },
+      "teacherBindings": {
+        "DVD": "12882221984",
+        "Amadou": "9404370792",
+        "Maria": "8437235414",
+        "Luiza": "11885516557",
+        "Ana Cee": "11451765170",
+        "JV": "8437235466",
+        "Zuffo": "11875299199",
+        "Jeff": "12745869149",
+        "Naià": "8437235428",
+        "Pedro": "11875525583",
+        "Julia Rachid": "13035606218",
+        "JJ": "12854847848"
+      }
+    },
+    {
+      "id": "8247142470",
+      "campus": "Park Way",
+      "session": "TTHM",
+      "student": {
+        "teacherId": "status",
+        "guardianEmails": "email_mm16k2c3"
+      },
+      "teacherBindings": {
+        "Leticia": "8437235492",
+        "Tainá": "12833463365",
+        "Ana 2": "8437235413",
+        "Jeff": "12745869149",
+        "Jordanna": "8437235475",
+        "Stella": "11248876487",
+        "JJ": "12854847848"
+      }
+    },
+    {
+      "id": "8247129996",
+      "campus": "Park Way",
+      "session": "TTHA",
+      "student": {
+        "teacherId": "status",
+        "guardianEmails": "email_mm169cmr"
+      },
+      "teacherBindings": {
+        "DVD": "12882221984",
+        "Amadou": "9404370792",
+        "Ana 2": "8437235413",
+        "Zuffo": "11875299199",
+        "Jeff": "12745869149",
+        "Naiá": "8437235428",
+        "Scott": "external:scott-galles",
+        "Stella": "11248876487",
+        "Tai": "12833463365",
+        "JJ": "12854847848"
+      }
+    },
+    {
+      "id": "8246189852",
+      "campus": "IATE",
+      "session": "TTHM",
+      "student": {
+        "teacherId": "status",
+        "guardianEmails": "lookup_mm1d9efs"
+      },
+      "teacherBindings": {
+        "Sam": "18001570839",
+        "Maria Clara": "8437235414",
+        "Rachid": "13035606218",
+        "JJ": "12854847848"
+      }
+    },
+    {
+      "id": "8344577284",
+      "campus": "IATE",
+      "session": "TTHA",
+      "student": {
+        "teacherId": "status",
+        "guardianEmails": "lookup_mm1dexnj"
+      },
+      "teacherBindings": {
+        "JV": "8437235466",
+        "Maria Clara": "8437235414",
+        "Jordanna": "8437235475",
+        "Júlia": "11258412386",
+        "Pedro": "11875525583",
+        "JJ": "12854847848"
+      }
+    }
+  ],
+  "groups": {
+    "MWM": "group_mm981f4y",
+    "MWA": "group_mm98j42d",
+    "TTHM": "group_mm983d9b",
+    "TTHA": "group_mm98nx2e"
+  },
+  "availabilityColumns": {
+    "teacherName": "name",
+    "inPersonAvailability": "dropdown_mm90jsg1",
+    "inPersonObservations": "text_mm90vrr2",
+    "onlineAvailability": "dropdown_mm90a5yd",
+    "onlineObservations": "text_mm904c43",
+    "phone": "phone_mm906wgj",
+    "email": "email_mm90p263"
+  },
+  "teacherColumns": {
+    "email": "email_mm5s9zep",
+    "phone": "phone"
+  },
+  "teacherEmailAliasColumns": [
+    "email"
+  ],
+  "meetingColumns": {
+    "student": "name",
+    "teacher": "text_mm92zvcq",
+    "parent": "text_mm92h2ch",
+    "session": "dropdown_mm925eft",
+    "date": "date_mm92p0s0",
+    "time": "hour_mm923ph0",
+    "format": "dropdown_mm92hwk8",
+    "phone": "phone_mm92enrx",
+    "email": "email_mm92mm3e",
+    "meetUrl": "ptsc_meet_link",
+    "timeText": "text_mm9dmesq"
+  },
+  "meetingTypes": {
+    "time": "hour",
+    "session": "dropdown",
+    "format": "dropdown"
+  },
+  "formatLabels": {
+    "in_person": "IN PERSON",
+    "online": "ONLINE"
+  },
+  "recordColumns": [
+    "ptsc_record_01",
+    "ptsc_record_02",
+    "ptsc_record_03",
+    "ptsc_record_04",
+    "ptsc_record_05",
+    "ptsc_record_06",
+    "ptsc_record_07",
+    "ptsc_record_08",
+    "ptsc_record_09",
+    "ptsc_record_10",
+    "ptsc_record_11",
+    "ptsc_record_12",
+    "ptsc_record_13",
+    "ptsc_record_14",
+    "ptsc_record_15",
+    "ptsc_record_16"
+  ],
+  "additionalTeacherIds": [
+    "external:scott-galles"
+  ],
+  "containsSecrets": false,
+  "onlineSchedulingCampus": "Park Way",
+  "retainedReferenceCampus": "IATE",
+  "notificationPhoneSources": {
+    "guardian": {
+      "board": "18439565900",
+      "column": "phone_mm92enrx"
+    },
+    "teacher": {
+      "board": "18439558509",
+      "column": "phone_mm906wgj"
+    },
+    "directoryPhoneUsed": false,
+    "numbersPendingUserEntry": true
+  },
+  "studentTeacherAssignment": "main_teacher_with_explicit_wc_cathy_exception",
+  "availabilityLocationPolicy": {
+    "online": "ignore_explicit_iate_suffix_and_deduplicate_period",
+    "in_person": "exclude_iate_selection_keep_park_way_selection",
+    "emptyAvailability": "valid_no_slots",
+    "availabilityIsNotStaffRole": true
+  },
+  "coTeachingRules": [
+    {
+      "key": "park-way-mwa-wc-cathy-2026",
+      "boardId": "8247126141",
+      "groupId": "group_mm6azxhh",
+      "date": "2026-12-04",
+      "primaryTeacherId": "13035606218",
+      "secondaryTeacherId": "11076933443"
+    }
+  ],
+  "confirmedAssistantAliases": {
+    "Maiguel&Malu": [
+      "9930197832",
+      "13099898912"
+    ]
+  },
+  "auxiliaryMeetingColumns": {
+    "timeText": {
+      "id": "text_mm9dmesq",
+      "title": "PTSC TIME",
+      "type": "text",
+      "purpose": "WhatsBoard variable; interval in America/Sao_Paulo; output only"
+    }
+  },
+  "notifications": {
+    "boardName": "PTSC Notifications",
+    "groupId": "topics",
+    "variableTitles": {
+      "parent_name": "PARENT",
+      "parent_full_name": "PARENT FULL NAME",
+      "student_name": "STUDENT",
+      "teacher_name": "TEACHER",
+      "teacher_first_name": "TEACHER FIRST NAME",
+      "date": "DATE",
+      "date_en": "DATE EN",
+      "time": "PTSC TIME",
+      "format_pt": "FORMAT PT",
+      "format_en": "FORMAT EN",
+      "access_details_pt": "ACCESS PT",
+      "access_details_en": "ACCESS EN",
+      "meet_link": "MEETING LINK",
+      "previous_date": "PREVIOUS DATE",
+      "previous_date_en": "PREVIOUS DATE EN",
+      "previous_time": "PREVIOUS TIME",
+      "requested_date": "REQUESTED DATE",
+      "requested_time": "REQUESTED TIME",
+      "request_id": "REQUEST ID",
+      "session": "SESSION",
+      "cancellation_reason_or_not_provided": "CANCELLATION REASON",
+      "canceled_by_role": "CANCELED BY"
+    },
+    "columns": {
+      "parent_name": "ptsc_parent_name",
+      "parent_full_name": "ptsc_parent_full_name",
+      "student_name": "ptsc_student_name",
+      "teacher_name": "ptsc_teacher_name",
+      "teacher_first_name": "ptsc_teacher_first_name",
+      "date": "ptsc_date",
+      "date_en": "ptsc_date_en",
+      "time": "ptsc_time",
+      "format_pt": "ptsc_format_pt",
+      "format_en": "ptsc_format_en",
+      "access_details_pt": "ptsc_access_details_pt",
+      "access_details_en": "ptsc_access_details_en",
+      "meet_link": "ptsc_meet_link",
+      "previous_date": "ptsc_previous_date",
+      "previous_date_en": "ptsc_previous_date_en",
+      "previous_time": "ptsc_previous_time",
+      "requested_date": "ptsc_requested_date",
+      "requested_time": "ptsc_requested_time",
+      "request_id": "ptsc_request_id",
+      "session": "ptsc_session",
+      "cancellation_reason_or_not_provided": "ptsc_cancel_reason",
+      "canceled_by_role": "ptsc_canceled_by_role",
+      "phone": "ptsc_recipient_phone",
+      "deliveryId": "ptsc_delivery_id",
+      "templateId": "ptsc_template_id",
+      "templateName": "ptsc_template_name",
+      "recipient": "ptsc_recipient_role",
+      "teacherId": "ptsc_teacher_id",
+      "payloadHash": "ptsc_payload_hash",
+      "text": "ptsc_message_body",
+      "providerMessageId": "ptsc_provider_message_id",
+      "dispatch": "ptsc_dispatch"
+    },
+    "dispatchMode": "draft_only",
+    "receiptContractVerified": false
+  }
+}

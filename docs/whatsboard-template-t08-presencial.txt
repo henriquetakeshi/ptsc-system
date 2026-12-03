@@ -1,0 +1,11 @@
+Olá, {{PARENT}}! 😊💜
+A modalidade da sua PTSC com {{TEACHER}} foi alterada com sucesso!
+Agora, sua reunião será presencial.
+Aluno(a): {{STUDENT}}
+Data: {{DATE}}
+Horário: {{PTSC TIME}}
+Modalidade: Presencial
+Duração: 15 minutos
+Local: Espaço físico da Joyful Village
+O link anterior do Google Meet não deverá mais ser utilizado para essa reunião.
+See you soon! 💜

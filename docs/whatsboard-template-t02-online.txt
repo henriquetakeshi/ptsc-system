@@ -1,0 +1,11 @@
+Olá, {{PARENT}}! 😊💜
+Sua PTSC com {{TEACHER}} foi agendada com sucesso!
+Confira os detalhes:
+Aluno(a): {{STUDENT}}
+Data: {{DATE}}
+Horário: {{PTSC TIME}}
+Modalidade: Online
+Duração: 15 minutos
+Link da reunião: {{MEETING LINK}}
+Caso precise cancelar, remarcar ou alterar a modalidade, você poderá fazer isso pelo sistema até duas horas antes do início da reunião.
+See you soon! 💜

@@ -1,0 +1,171 @@
+{
+  "boardId": "18441443981",
+  "boardName": "PTSC Notifications",
+  "boardUrl": "https://jvillage.monday.com/boards/18441443981",
+  "groupId": "topics",
+  "variables": {
+    "parent_name": "PARENT",
+    "parent_full_name": "PARENT FULL NAME",
+    "student_name": "STUDENT",
+    "teacher_name": "TEACHER",
+    "teacher_first_name": "TEACHER FIRST NAME",
+    "date": "DATE",
+    "date_en": "DATE EN",
+    "time": "PTSC TIME",
+    "format_pt": "FORMAT PT",
+    "format_en": "FORMAT EN",
+    "access_details_pt": "ACCESS PT",
+    "access_details_en": "ACCESS EN",
+    "meet_link": "MEETING LINK",
+    "previous_date": "PREVIOUS DATE",
+    "previous_date_en": "PREVIOUS DATE EN",
+    "previous_time": "PREVIOUS TIME",
+    "requested_date": "REQUESTED DATE",
+    "requested_time": "REQUESTED TIME",
+    "request_id": "REQUEST ID",
+    "session": "SESSION",
+    "cancellation_reason_or_not_provided": "CANCELLATION REASON",
+    "canceled_by_role": "CANCELED BY"
+  },
+  "templates": [
+    {
+      "id": "T02",
+      "variant": "in_person",
+      "name": "PTSC T02 - Confirmação presencial - PT",
+      "recipient": "guardian",
+      "overrides": {
+        "format_pt": "Presencial",
+        "access_details_pt": "Local: Espaço físico da Joyful Village"
+      }
+    },
+    {
+      "id": "T02",
+      "variant": "online",
+      "name": "PTSC T02 - Confirmação online - PT",
+      "recipient": "guardian",
+      "overrides": {
+        "format_pt": "Online",
+        "access_details_pt": "Link da reunião: {{MEETING LINK}}"
+      }
+    },
+    {
+      "id": "T03",
+      "name": "PTSC T03 - Confirmação do teacher - EN",
+      "recipient": "teacher"
+    },
+    {
+      "id": "T04",
+      "name": "PTSC T04 - Remarcação do responsável - PT",
+      "recipient": "guardian"
+    },
+    {
+      "id": "T05",
+      "name": "PTSC T05 - Remarcação do teacher - EN",
+      "recipient": "teacher"
+    },
+    {
+      "id": "T06",
+      "name": "PTSC T06 - Alteração para online - PT",
+      "recipient": "guardian"
+    },
+    {
+      "id": "T07",
+      "name": "PTSC T07 - Alteração para online - EN",
+      "recipient": "teacher"
+    },
+    {
+      "id": "T08",
+      "name": "PTSC T08 - Alteração para presencial - PT",
+      "recipient": "guardian"
+    },
+    {
+      "id": "T09",
+      "name": "PTSC T09 - Alteração para presencial - EN",
+      "recipient": "teacher"
+    },
+    {
+      "id": "T10",
+      "name": "PTSC T10 - Cancelamento do responsável - PT",
+      "recipient": "guardian"
+    },
+    {
+      "id": "T11",
+      "name": "PTSC T11 - Cancelamento do teacher - EN",
+      "recipient": "teacher"
+    },
+    {
+      "id": "T12",
+      "name": "PTSC T12 - Cancelamento para administração - PT",
+      "recipient": "admin"
+    },
+    {
+      "id": "T13",
+      "name": "PTSC T13 - Solicitação recebida - PT",
+      "recipient": "guardian"
+    },
+    {
+      "id": "T14",
+      "name": "PTSC T14 - Nova solicitação para administração - PT",
+      "recipient": "admin"
+    },
+    {
+      "id": "T15",
+      "name": "PTSC T15 - Horário alternativo aprovado - PT",
+      "recipient": "guardian"
+    },
+    {
+      "id": "T16",
+      "name": "PTSC T16 - Horário alternativo aprovado - EN",
+      "recipient": "teacher"
+    },
+    {
+      "id": "T17",
+      "name": "PTSC T17 - Horário alternativo recusado - PT",
+      "recipient": "guardian"
+    },
+    {
+      "id": "T18",
+      "name": "PTSC T18 - Participação docente atualizada - PT",
+      "recipient": "guardian"
+    },
+    {
+      "id": "T19",
+      "name": "PTSC T19 - Participação docente atualizada - EN",
+      "recipient": "teacher"
+    }
+  ],
+  "columns": {
+    "parent_name": "ptsc_parent_name",
+    "parent_full_name": "ptsc_parent_full_name",
+    "student_name": "ptsc_student_name",
+    "teacher_name": "ptsc_teacher_name",
+    "teacher_first_name": "ptsc_teacher_first_name",
+    "date": "ptsc_date",
+    "date_en": "ptsc_date_en",
+    "time": "ptsc_time",
+    "format_pt": "ptsc_format_pt",
+    "format_en": "ptsc_format_en",
+    "access_details_pt": "ptsc_access_details_pt",
+    "access_details_en": "ptsc_access_details_en",
+    "meet_link": "ptsc_meet_link",
+    "previous_date": "ptsc_previous_date",
+    "previous_date_en": "ptsc_previous_date_en",
+    "previous_time": "ptsc_previous_time",
+    "requested_date": "ptsc_requested_date",
+    "requested_time": "ptsc_requested_time",
+    "request_id": "ptsc_request_id",
+    "session": "ptsc_session",
+    "cancellation_reason_or_not_provided": "ptsc_cancel_reason",
+    "canceled_by_role": "ptsc_canceled_by_role",
+    "phone": "ptsc_recipient_phone",
+    "deliveryId": "ptsc_delivery_id",
+    "templateId": "ptsc_template_id",
+    "templateName": "ptsc_template_name",
+    "recipient": "ptsc_recipient_role",
+    "teacherId": "ptsc_teacher_id",
+    "payloadHash": "ptsc_payload_hash",
+    "text": "ptsc_message_body",
+    "providerMessageId": "ptsc_provider_message_id",
+    "dispatch": "ptsc_dispatch"
+  }
+}

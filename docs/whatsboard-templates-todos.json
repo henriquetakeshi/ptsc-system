@@ -1,0 +1,315 @@
+{
+  "boardId": "18441443981",
+  "boardName": "PTSC Notifications",
+  "templates": [
+    {
+      "id": "T02",
+      "variant": "in_person",
+      "name": "PTSC T02 - Confirmação presencial - PT",
+      "recipient": "guardian",
+      "overrides": {
+        "format_pt": "Presencial",
+        "access_details_pt": "Local: Espaço físico da Joyful Village"
+      },
+      "key": "T02:in_person",
+      "variables": [
+        "PARENT",
+        "TEACHER",
+        "STUDENT",
+        "DATE",
+        "PTSC TIME"
+      ],
+      "text": "Olá, {{PARENT}}! 😊💜\nSua PTSC com {{TEACHER}} foi agendada com sucesso!\nConfira os detalhes:\nAluno(a): {{STUDENT}}\nData: {{DATE}}\nHorário: {{PTSC TIME}}\nModalidade: Presencial\nDuração: 15 minutos\nLocal: Espaço físico da Joyful Village\nCaso precise cancelar, remarcar ou alterar a modalidade, você poderá fazer isso pelo sistema até duas horas antes do início da reunião.\nSee you soon! 💜"
+    },
+    {
+      "id": "T02",
+      "variant": "online",
+      "name": "PTSC T02 - Confirmação online - PT",
+      "recipient": "guardian",
+      "overrides": {
+        "format_pt": "Online",
+        "access_details_pt": "Link da reunião: {{MEETING LINK}}"
+      },
+      "key": "T02:online",
+      "variables": [
+        "PARENT",
+        "TEACHER",
+        "STUDENT",
+        "DATE",
+        "PTSC TIME",
+        "MEETING LINK"
+      ],
+      "text": "Olá, {{PARENT}}! 😊💜\nSua PTSC com {{TEACHER}} foi agendada com sucesso!\nConfira os detalhes:\nAluno(a): {{STUDENT}}\nData: {{DATE}}\nHorário: {{PTSC TIME}}\nModalidade: Online\nDuração: 15 minutos\nLink da reunião: {{MEETING LINK}}\nCaso precise cancelar, remarcar ou alterar a modalidade, você poderá fazer isso pelo sistema até duas horas antes do início da reunião.\nSee you soon! 💜"
+    },
+    {
+      "id": "T03",
+      "name": "PTSC T03 - Confirmação do teacher - EN",
+      "recipient": "teacher",
+      "key": "T03",
+      "variables": [
+        "TEACHER FIRST NAME",
+        "DATE EN",
+        "PTSC TIME",
+        "PARENT FULL NAME",
+        "STUDENT",
+        "FORMAT EN",
+        "ACCESS EN"
+      ],
+      "text": "Hi, {{TEACHER FIRST NAME}}! 😊💜\nYou have a PTSC scheduled for {{DATE EN}} at {{PTSC TIME}} with {{PARENT FULL NAME}} and {{STUDENT}}!\nFormat: {{FORMAT EN}}\nDuration: 15 minutes\n{{ACCESS EN}}\nSee you soon! 💜"
+    },
+    {
+      "id": "T04",
+      "name": "PTSC T04 - Remarcação do responsável - PT",
+      "recipient": "guardian",
+      "key": "T04",
+      "variables": [
+        "PARENT",
+        "TEACHER",
+        "STUDENT",
+        "PREVIOUS DATE",
+        "PREVIOUS TIME",
+        "DATE",
+        "PTSC TIME",
+        "FORMAT PT",
+        "ACCESS PT"
+      ],
+      "text": "Olá, {{PARENT}}! 😊💜\nSua PTSC com {{TEACHER}} foi remarcada com sucesso!\nConfira os detalhes atualizados:\nAluno(a): {{STUDENT}}\nData anterior: {{PREVIOUS DATE}}\nHorário anterior: {{PREVIOUS TIME}}\nNova data: {{DATE}}\nNovo horário: {{PTSC TIME}}\nModalidade: {{FORMAT PT}}\nDuração: 15 minutos\n{{ACCESS PT}}\nCaso precise fazer outra alteração, você poderá gerenciar sua PTSC pelo sistema até duas horas antes do início da reunião.\nSee you soon! 💜"
+    },
+    {
+      "id": "T05",
+      "name": "PTSC T05 - Remarcação do teacher - EN",
+      "recipient": "teacher",
+      "key": "T05",
+      "variables": [
+        "TEACHER FIRST NAME",
+        "PARENT FULL NAME",
+        "STUDENT",
+        "PREVIOUS DATE EN",
+        "PREVIOUS TIME",
+        "DATE EN",
+        "PTSC TIME",
+        "FORMAT EN",
+        "ACCESS EN"
+      ],
+      "text": "Hi, {{TEACHER FIRST NAME}}! 😊💜\nYour PTSC with {{PARENT FULL NAME}} and {{STUDENT}} has been rescheduled!\nHere are the updated details:\nPrevious date: {{PREVIOUS DATE EN}}\nPrevious time: {{PREVIOUS TIME}}\nNew date: {{DATE EN}}\nNew time: {{PTSC TIME}}\nFormat: {{FORMAT EN}}\nDuration: 15 minutes\n{{ACCESS EN}}\nPlease refer to the updated schedule.\nSee you soon! 💜"
+    },
+    {
+      "id": "T06",
+      "name": "PTSC T06 - Alteração para online - PT",
+      "recipient": "guardian",
+      "key": "T06",
+      "variables": [
+        "PARENT",
+        "TEACHER",
+        "STUDENT",
+        "DATE",
+        "PTSC TIME",
+        "MEETING LINK"
+      ],
+      "text": "Olá, {{PARENT}}! 😊💜\nA modalidade da sua PTSC com {{TEACHER}} foi alterada com sucesso!\nAgora, sua reunião será online, pelo Google Meet.\nAluno(a): {{STUDENT}}\nData: {{DATE}}\nHorário: {{PTSC TIME}}\nModalidade: Online\nDuração: 15 minutos\nLink da reunião: {{MEETING LINK}}\nNo dia e horário agendados, basta acessar o link acima para participar!\nSee you online! 💜"
+    },
+    {
+      "id": "T07",
+      "name": "PTSC T07 - Alteração para online - EN",
+      "recipient": "teacher",
+      "key": "T07",
+      "variables": [
+        "TEACHER FIRST NAME",
+        "PARENT FULL NAME",
+        "STUDENT",
+        "DATE EN",
+        "PTSC TIME",
+        "MEETING LINK"
+      ],
+      "text": "Hi, {{TEACHER FIRST NAME}}! 😊💜\nYour PTSC with {{PARENT FULL NAME}} and {{STUDENT}} has been updated!\nThe meeting will now take place online, via Google Meet.\nDate: {{DATE EN}}\nTime: {{PTSC TIME}}\nFormat: Online\nDuration: 15 minutes\nMeeting link: {{MEETING LINK}}\nPlease use this link to join the meeting at the scheduled time!\nSee you online! 💜"
+    },
+    {
+      "id": "T08",
+      "name": "PTSC T08 - Alteração para presencial - PT",
+      "recipient": "guardian",
+      "key": "T08",
+      "variables": [
+        "PARENT",
+        "TEACHER",
+        "STUDENT",
+        "DATE",
+        "PTSC TIME"
+      ],
+      "text": "Olá, {{PARENT}}! 😊💜\nA modalidade da sua PTSC com {{TEACHER}} foi alterada com sucesso!\nAgora, sua reunião será presencial.\nAluno(a): {{STUDENT}}\nData: {{DATE}}\nHorário: {{PTSC TIME}}\nModalidade: Presencial\nDuração: 15 minutos\nLocal: Espaço físico da Joyful Village\nO link anterior do Google Meet não deverá mais ser utilizado para essa reunião.\nSee you soon! 💜"
+    },
+    {
+      "id": "T09",
+      "name": "PTSC T09 - Alteração para presencial - EN",
+      "recipient": "teacher",
+      "key": "T09",
+      "variables": [
+        "TEACHER FIRST NAME",
+        "PARENT FULL NAME",
+        "STUDENT",
+        "DATE EN",
+        "PTSC TIME"
+      ],
+      "text": "Hi, {{TEACHER FIRST NAME}}! 😊💜\nYour PTSC with {{PARENT FULL NAME}} and {{STUDENT}} has been updated!\nThe meeting will now take place in person.\nDate: {{DATE EN}}\nTime: {{PTSC TIME}}\nFormat: In person\nDuration: 15 minutes\nLocation: Joyful Village premises\nThe previous Google Meet link should no longer be used for this meeting.\nSee you soon! 💜"
+    },
+    {
+      "id": "T10",
+      "name": "PTSC T10 - Cancelamento do responsável - PT",
+      "recipient": "guardian",
+      "key": "T10",
+      "variables": [
+        "PARENT",
+        "TEACHER",
+        "STUDENT",
+        "DATE",
+        "PTSC TIME",
+        "FORMAT PT"
+      ],
+      "text": "Olá, {{PARENT}}! 😊💜\nSua PTSC com {{TEACHER}} foi cancelada com sucesso.\nConfira os dados da reunião cancelada:\nAluno(a): {{STUDENT}}\nData: {{DATE}}\nHorário: {{PTSC TIME}}\nModalidade: {{FORMAT PT}}\nCaso queira agendar uma nova PTSC, você poderá consultar os horários disponíveis pelo sistema, conforme a disponibilidade do teacher e as datas da campanha.\nEsperamos ver você em breve! 💜"
+    },
+    {
+      "id": "T11",
+      "name": "PTSC T11 - Cancelamento do teacher - EN",
+      "recipient": "teacher",
+      "key": "T11",
+      "variables": [
+        "TEACHER FIRST NAME",
+        "PARENT FULL NAME",
+        "STUDENT",
+        "DATE EN",
+        "PTSC TIME",
+        "FORMAT EN"
+      ],
+      "text": "Hi, {{TEACHER FIRST NAME}}! 😊💜\nYour PTSC with {{PARENT FULL NAME}} and {{STUDENT}} has been canceled.\nHere are the details of the canceled meeting:\nDate: {{DATE EN}}\nTime: {{PTSC TIME}}\nFormat: {{FORMAT EN}}\nThis meeting is no longer scheduled, and the time slot has been released.\nThank you! 💜"
+    },
+    {
+      "id": "T12",
+      "name": "PTSC T12 - Cancelamento para administração - PT",
+      "recipient": "admin",
+      "key": "T12",
+      "variables": [
+        "STUDENT",
+        "PARENT FULL NAME",
+        "TEACHER",
+        "SESSION",
+        "DATE",
+        "PTSC TIME",
+        "FORMAT PT",
+        "CANCELLATION REASON",
+        "CANCELED BY"
+      ],
+      "text": "Olá, equipe! 💜\nUma PTSC foi cancelada no sistema.\nAluno(a): {{STUDENT}}\nResponsável: {{PARENT FULL NAME}}\nTeacher: {{TEACHER}}\nSession: {{SESSION}}\nData: {{DATE}}\nHorário: {{PTSC TIME}}\nModalidade: {{FORMAT PT}}\nMotivo: {{CANCELLATION REASON}}\nCancelamento realizado por: {{CANCELED BY}}\nSituação: Cancelamento registrado no Monday.com.\nO horário anterior foi liberado e o evento correspondente foi tratado conforme a modalidade."
+    },
+    {
+      "id": "T13",
+      "name": "PTSC T13 - Solicitação recebida - PT",
+      "recipient": "guardian",
+      "key": "T13",
+      "variables": [
+        "PARENT",
+        "TEACHER",
+        "STUDENT",
+        "REQUESTED DATE",
+        "REQUESTED TIME",
+        "FORMAT PT"
+      ],
+      "text": "Olá, {{PARENT}}! 😊💜\nRecebemos sua solicitação de um horário alternativo para realizar a PTSC com {{TEACHER}}!\nAluno(a): {{STUDENT}}\nData solicitada: {{REQUESTED DATE}}\nHorário solicitado: {{REQUESTED TIME}}\nModalidade: {{FORMAT PT}}\nSua solicitação será analisada pela nossa equipe, considerando a disponibilidade do teacher.\nImportante: esse horário ainda não está confirmado. Você receberá uma nova mensagem quando tivermos uma resposta.\nCaso já tenha uma PTSC agendada, ela continuará válida enquanto sua solicitação estiver em análise.\nThank you! 💜"
+    },
+    {
+      "id": "T14",
+      "name": "PTSC T14 - Nova solicitação para administração - PT",
+      "recipient": "admin",
+      "key": "T14",
+      "variables": [
+        "STUDENT",
+        "PARENT FULL NAME",
+        "TEACHER",
+        "SESSION",
+        "FORMAT PT",
+        "REQUESTED DATE",
+        "REQUESTED TIME",
+        "REQUEST ID"
+      ],
+      "text": "Olá, equipe! 💜\nUma nova solicitação de horário alternativo foi registrada.\nAluno(a): {{STUDENT}}\nResponsável: {{PARENT FULL NAME}}\nTeacher: {{TEACHER}}\nSession: {{SESSION}}\nModalidade: {{FORMAT PT}}\nData solicitada: {{REQUESTED DATE}}\nHorário solicitado: {{REQUESTED TIME}}\nIdentificador: {{REQUEST ID}}\nSituação: Aguardando análise.\nÉ necessário confirmar a jornada e a disponibilidade com o teacher e verificar os critérios de aprovação antes de responder à família.\nA solicitação ainda não reservou um horário e não gerou evento no Google Meet."
+    },
+    {
+      "id": "T15",
+      "name": "PTSC T15 - Horário alternativo aprovado - PT",
+      "recipient": "guardian",
+      "key": "T15",
+      "variables": [
+        "PARENT",
+        "TEACHER",
+        "STUDENT",
+        "DATE",
+        "PTSC TIME",
+        "FORMAT PT",
+        "ACCESS PT"
+      ],
+      "text": "Olá, {{PARENT}}! 😊💜\nBoa notícia! Sua solicitação de horário alternativo para a PTSC com {{TEACHER}} foi aprovada!\nConfira os detalhes da sua reunião confirmada:\nAluno(a): {{STUDENT}}\nData: {{DATE}}\nHorário: {{PTSC TIME}}\nModalidade: {{FORMAT PT}}\nDuração: 15 minutos\n{{ACCESS PT}}\nSee you soon! 💜"
+    },
+    {
+      "id": "T16",
+      "name": "PTSC T16 - Horário alternativo aprovado - EN",
+      "recipient": "teacher",
+      "key": "T16",
+      "variables": [
+        "TEACHER FIRST NAME",
+        "PARENT FULL NAME",
+        "STUDENT",
+        "DATE EN",
+        "PTSC TIME",
+        "FORMAT EN",
+        "ACCESS EN"
+      ],
+      "text": "Hi, {{TEACHER FIRST NAME}}! 😊💜\nAn alternative time has been approved for your PTSC with {{PARENT FULL NAME}} and {{STUDENT}}!\nHere are the confirmed meeting details:\nDate: {{DATE EN}}\nTime: {{PTSC TIME}}\nFormat: {{FORMAT EN}}\nDuration: 15 minutes\n{{ACCESS EN}}\nThis meeting is now confirmed in your PTSC schedule.\nSee you soon! 💜"
+    },
+    {
+      "id": "T17",
+      "name": "PTSC T17 - Horário alternativo recusado - PT",
+      "recipient": "guardian",
+      "key": "T17",
+      "variables": [
+        "PARENT",
+        "TEACHER",
+        "STUDENT",
+        "REQUESTED DATE",
+        "REQUESTED TIME",
+        "FORMAT PT"
+      ],
+      "text": "Olá, {{PARENT}}! 😊💜\nAnalisamos sua solicitação de horário alternativo para a PTSC com {{TEACHER}}.\nInfelizmente, não foi possível confirmar o horário solicitado.\nAluno(a): {{STUDENT}}\nData solicitada: {{REQUESTED DATE}}\nHorário solicitado: {{REQUESTED TIME}}\nModalidade: {{FORMAT PT}}\nVocê pode consultar os horários disponíveis pelo sistema ou entrar em contato com a equipe da Joyful Village para receber orientações.\nCaso você já tenha uma PTSC agendada, ela permanece válida, sem alterações.\nThank you for understanding! 💜"
+    },
+    {
+      "id": "T18",
+      "name": "PTSC T18 - Participação docente atualizada - PT",
+      "recipient": "guardian",
+      "key": "T18",
+      "variables": [
+        "PARENT",
+        "STUDENT",
+        "TEACHER",
+        "DATE",
+        "PTSC TIME",
+        "FORMAT PT",
+        "ACCESS PT"
+      ],
+      "text": "Olá, {{PARENT}}! 😊💜\nAtualizamos os professores que atenderão sua PTSC.\nAluno(a): {{STUDENT}}\nProfessores: {{TEACHER}}\nData: {{DATE}}\nHorário: {{PTSC TIME}}\nModalidade: {{FORMAT PT}}\nA data e o horário permanecem os mesmos. Na sexta da WC Cathy, Julia e Clara atendem juntas quando há uma única reserva; com duas reservas simultâneas, cada família é atendida por uma delas.\n{{ACCESS PT}}\nSee you soon! 💜"
+    },
+    {
+      "id": "T19",
+      "name": "PTSC T19 - Participação docente atualizada - EN",
+      "recipient": "teacher",
+      "key": "T19",
+      "variables": [
+        "TEACHER FIRST NAME",
+        "PARENT FULL NAME",
+        "STUDENT",
+        "TEACHER",
+        "DATE EN",
+        "PTSC TIME",
+        "FORMAT EN",
+        "ACCESS EN"
+      ],
+      "text": "Hi, {{TEACHER FIRST NAME}}! 😊💜\nYour attendance for the PTSC with {{PARENT FULL NAME}} and {{STUDENT}} has been updated.\nAssigned teachers: {{TEACHER}}\nDate: {{DATE EN}}\nTime: {{PTSC TIME}}\nFormat: {{FORMAT EN}}\nThe meeting date and time are unchanged. Friday WC Cathy appointments are shared unless two families book the same time.\n{{ACCESS EN}}\nThank you! 💜"
+    }
+  ]
+}

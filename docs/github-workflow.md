@@ -1,0 +1,76 @@
+# Desenvolvimento em duas máquinas com GitHub
+
+Migração autorizada em 03/12/2026 para a conta autenticada `henriquetakeshi`, informada pelo solicitante como sua conta pessoal. Destino privado: `henriquetakeshi/ptsc-system`. O Git acompanha o código e a documentação; credenciais, dados dos bancos, dependências, builds, relatórios privados e backups ficam fora do repositório.
+
+## Preparação realizada
+
+O repositório fica na pasta `ptsc-system`, sem incluir a pasta de restauração. O `git-original/.git` do backup não contém os objetos necessários para restaurar um histórico Git utilizável; foi preservado separado. O histórico novo começa no código restaurado, com a funcionalidade atualmente publicada e a preparação portátil, sem incorporar commits antigos não auditados.
+
+`.gitignore` protege `.env*` exceto o exemplo, `.vercel`, `.tmp`, `node_modules`, `.next`, relatórios, logs, configurações de agentes, chaves e arquivos privados. Documentos locais revisados fazem parte do repositório privado; documentos canônicos do Drive continuam sujeitos à rotina de AGENTS.md. Arquivos Word e PDF permanecem binários. `.gitattributes` normaliza arquivos textuais para evitar alterações artificiais entre máquinas.
+
+`main` conserva o código validado. `develop` é a branch compartilhada para o desenvolvimento diário. Nenhum push publica automaticamente nesta etapa: o projeto Vercel existente permanece sem integração Git e o deploy continua pela CLI após validação, segundo a autorização vigente. A integração automática com a Vercel será tratada separadamente depois de validar o clone na outra máquina; não importar como novo projeto, copiar secrets de Production para Preview ou alterar DNS/bancos.
+
+## Primeira configuração em outra máquina
+
+1. Instalar Git, VS Code e Node.js 22.x. `.nvmrc` e `.node-version` registram 22.23.5. Com um gerenciador de versões, instalar/selecionar essa versão. Não instalar dependências com outra versão principal do Node.
+2. Autenticar o GitHub no navegador pela CLI ou pelo gerenciador de credenciais do Git. Não colocar token na URL remota ou em arquivos do repositório. Cada máquina mantém sua própria autorização; o e-mail sozinho não autentica o Git.
+3. Clonar e abrir a pasta do repositório:
+
+```powershell
+git clone https://github.com/henriquetakeshi/ptsc-system.git
+cd ptsc-system
+git switch develop
+node --version
+npm.cmd ci
+code .
+```
+
+No macOS/Linux, usar `npm` em vez de `npm.cmd`. O primeiro clone deve ser feito em uma pasta nova, sem copiar `.git` sobre arquivos antigos. A cópia antiga permanece até conferir o clone.
+
+4. Para desenvolver com dados fictícios, não é necessário restaurar segredos de produção:
+
+```powershell
+npm.cmd run dev
+```
+
+Abrir http://127.0.0.1:3000. As tarefas do VS Code também usam `scripts/local.mjs`, que reside no repositório. O iniciador limpa credenciais herdadas e variáveis presentes em todos os `.env*`, ativa demonstração, desativa gravações/transportes reais e usa um segredo de sessão aleatório só para o processo. O build local mantém a barreira que impede servir demo em NODE_ENV=production; o fluxo demonstrativo é `dev`, não `start`.
+
+No computador emprestado, se `node` resolver para Node 26, o iniciador reconhece a instalação portátil Node 22 já restaurada ao lado do projeto e a usa. Esse fallback é opcional e não precisa existir na segunda máquina, que deve ter Node 22 ativo. Instalações de pacotes continuam exigindo selecionar Node 22 antes de `npm ci`.
+
+5. Conferir o projeto antes de enviar mudanças:
+
+```powershell
+npm.cmd run check:local
+```
+
+Esse comando gera tipos Next.js, verifica TypeScript e lint, executa testes fictícios e o build. Logs ficam em `.tmp/local`, fora do Git. Testes locais usam um worker e tolerância de quinze segundos para a criptografia em máquinas lentas, sem mudar os limites de autenticação do produto. O `next-env.d.ts` é gerado localmente e ignorado; `typecheck` gera os tipos necessários inclusive em clone novo.
+
+Testes de navegador opcionais:
+
+```powershell
+npm.cmd run browsers:local
+npm.cmd run test:e2e:local -- --config=playwright.responsive.config.ts family-conflicts.spec.ts
+```
+
+Encerrar o servidor de desenvolvimento antes do build ou de testes que iniciam seu próprio servidor. Alguns cenários da campanha têm datas fixas e precisam de fixtures atualizadas ao passar a data; isso não autoriza mudar datas de produção nem executar a suíte demonstrativa contra o domínio real. Não testar notificações com contatos reais.
+
+## Troca diária de computador
+
+Antes de começar, com o diretório limpo:
+
+```powershell
+git switch develop
+git pull --ff-only
+```
+
+Ao terminar, salvar, conferir o diff, fazer commit e push pelo controle de código-fonte do VS Code. Mudanças apenas salvas ou commitadas localmente não chegam à outra máquina. Esperar o push concluir antes de trocar de computador. Se `pull --ff-only` recusar por divergência, não usar force push nem apagar arquivos; comparar e resolver o histórico. Para tarefas simultâneas, criar branches `feature/nome-da-tarefa` e integrar por pull request.
+
+Quando uma alteração estiver aprovada, integrar em `main` após os checks. Manter `develop` atualizada com `main`. As branches são as mesmas no GitHub, com uma cópia local em cada computador; não é necessário manter uma branch por máquina. Não sincronizar a pasta de trabalho por OneDrive/Drive enquanto usa Git.
+
+## Credenciais e Vercel
+
+`.env.example` é referência de nomes de variáveis, não um conjunto de credenciais. O modo demonstrativo funciona sem `.env.local`. Configurações reais, quando necessárias para uma operação autorizada, devem ser restauradas por canal seguro ou gerenciador de senhas, em arquivos ignorados. GitHub não substitui backup dos bancos ou guarda segura das credenciais.
+
+Para futuros deploys pela segunda máquina, autenticar a conta Vercel e vincular **o projeto já existente** `joyful-village-ptsc-system`, da equipe `henriques-projects-64b395d1`. Conferir o ID `prj_Hm1M80rvMcE617wV7UrfWyCgSrPf` antes de publicar. `.vercel/project.json` é local e não vai para o Git. Não executar `env pull` sobre um `.env.local` existente sem revisar o destino. O build remoto continua usando `npm run check`; a migração não exige mudar variáveis remotas.
+
+O terminal deste workspace restaurado ainda pode abrir no diretório pai: comandos npm e Git devem ser executados dentro de `ptsc-system`. No clone novo, abrir diretamente a raiz do repositório no VS Code resolve essa diferença. Não há necessidade de copiar o workspace do computador emprestado.

@@ -1,0 +1,59 @@
+{
+  "name": "joyful-village-ptsc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "node scripts/local.mjs dev",
+    "build": "next build --webpack",
+    "start": "next start --hostname 127.0.0.1",
+    "typecheck": "next typegen && tsc --noEmit",
+    "lint": "eslint src tests e2e homologation",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "test:responsive": "node scripts/test-responsive.mjs",
+    "email:test": "node scripts/test-email.mjs",
+    "meet:access": "node scripts/meet-access.mjs",
+    "staff:password": "node scripts/configure-staff-password.mjs",
+    "monday:check": "vitest run --config vitest.monday.config.ts",
+    "infra:init": "node scripts/initialize-infrastructure.mjs",
+    "infra:check": "node scripts/check-infrastructure.mjs",
+    "redis:check": "node scripts/test-redis.mjs",
+    "check": "npm run typecheck && npm run lint && npm test && npm run build",
+    "dev:local": "node scripts/local.mjs dev",
+    "check:local": "node scripts/local.mjs check",
+    "test:local": "node scripts/local.mjs test",
+    "typecheck:local": "node scripts/local.mjs typecheck",
+    "lint:local": "node scripts/local.mjs lint",
+    "build:local": "node scripts/local.mjs build",
+    "test:e2e:local": "node scripts/local.mjs e2e",
+    "browsers:local": "node scripts/local.mjs browsers"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.2.0",
+    "@neondatabase/serverless": "1.2.1",
+    "lucide-react": "^0.468.0",
+    "next": "^16.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "server-only": "^0.0.1",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@playwright/test": "^1.56.0",
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^16.0.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^4.0.0"
+  }
+}
