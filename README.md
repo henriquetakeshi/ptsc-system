@@ -1,5 +1,13 @@
 # PTSC Scheduling · Joyful Village
 
+## GitHub e duas máquinas — 03/12/2026
+
+Repositório privado https://github.com/henriquetakeshi/ptsc-system criado e enviado nas branches main e develop. Código e integrações da aplicação publicados foram preservados; novos scripts portáteis de desenvolvimento limpam credenciais, usam Node 22 e mantêm dados demonstrativos. next-env.d.ts é gerado localmente, com typegen antes do tsc. O histórico começa no snapshot restaurado auditado; o git-original do backup não continha objetos utilizáveis e não foi importado. Arquivos privados/credenciais, builds, dependências e evidências não foram enviados.
+
+Vercel preservada: mesmo projeto joyful-village-ptsc-system, Node22.x, deployment dpl_8xCckuMHVoFFKq9N7KQNBbqzNiNP, sem vínculo Git e com metadados de ambiente idênticos antes/depois. Nenhum deploy, DNS ou banco alterado. Integração automática Git/Vercel continua como etapa posterior; deployments permanecem pela CLI após validação. A autorização expressa de migração substitui a proibição histórica de GitHub.
+
+Guia: [clonar, desenvolver e sincronizar](docs/github-workflow.md).
+
 ## Horários de filhos diferentes — 02/12/2026
 
 Production dpl_8xCckuMHVoFFKq9N7KQNBbqzNiNP, READY em https://ptsc.joyful.com.br; anterior recuperável dpl_9TG6w2PYjHT6VUsbYmpscTHsbucm. O mesmo titular, identificado por ownerEmail normalizado, não pode confirmar reuniões de filhos diferentes em intervalos sobrepostos, inclusive com professores/modalidades diferentes. A interface mostra o alerta “Já existe uma reunião nesse horário”. Reserva, confirmação, remarcação/modalidade e envio/aprovação de solicitação revalidam; nova trava do titular usa a coordenação persistente existente. Contato de entrega não transfere titularidade; e-mails distintos não são agrupados automaticamente. Canceladas/propostas não ocupam tempo; adjacência e exceções consecutivas docentes são preservadas. Registros antigos permanecem intactos, sem ajuste retroativo.
