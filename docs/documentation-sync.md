@@ -1,5 +1,13 @@
 # Atualização da documentação no Google Drive
 
+## Integração automática main/Vercel — 03/12/2026
+
+Integração validada: PR #1 integrado na main, merge b08d29fad7de927ca8f676bae0f1a909175ecd82; a Vercel criou automaticamente dpl_E4TcMDMnzxt3ARCjXVAYd5nmTvoE, source=git/ref=main, READY em https://ptsc.joyful.com.br. Referência anterior dpl_8xCckuMHVoFFKq9N7KQNBbqzNiNP. Quatrocentos testes/32 arquivos, TypeScript, lint sem erros (um aviso preexistente) e build aprovados localmente e na Vercel. Somente main publica automaticamente; develop e demais branches não geram Preview automático. Push direto em main também publica e deve ser evitado no trabalho diário. O build remoto npm run check precisa passar antes de servir a nova revisão; uma falha mantém a versão anterior.
+
+A conexão foi autorizada pelo solicitante; GitHub App liberado e vinculação concluída na tela Git do projeto existente após recusa genérica da CLI. Nenhum novo projeto, variável, banco ou DNS alterado. Node22.x, build/install/root, proteções, autoatribuição e metadados de ambiente preservados. Domínio customizado e aliases anteriores mantidos; aliases gerados pelo próprio Git deployment são artefatos da Vercel. Páginas e bootstrap em 200, acesso administrativo anônimo em 401, demo desativado e zero erros no intervalo observado. Auditoria das dependências de produção: zero vulnerabilidades; avisos npm completos de desenvolvimento ficam para manutenção separada. Sem dados, sessões, reservas, eventos ou notificações reais para teste. Servidor local permanece encerrado a pedido do usuário.
+
+Cinco documentos avaliados: ERS e Visão preservadas por não haver alteração funcional ou de escopo de negócio; ARQ e OPS atualizadas no fluxo versionado/deploy, TST atualizado em RT-40. Nativos com requiredRevisionId e releitura, tabelas10/11/8 e abas preservadas; fontes locais sincronizadas. Paginação PDF não revalidada. Ver docs/github-workflow.md e .tmp/vercel-git/automatic-verification.json. A autorização desta etapa substitui as restrições históricas de CLI exclusiva, sem autorizar operações reais de negócio para teste.
+
 ## Migração GitHub — 03/12/2026
 
 Repositório privado https://github.com/henriquetakeshi/ptsc-system criado e enviado nas branches main e develop. Código e integrações da aplicação publicados foram preservados; novos scripts portáteis de desenvolvimento limpam credenciais, usam Node 22 e mantêm dados demonstrativos. next-env.d.ts é gerado localmente, com typegen antes do tsc. O histórico começa no snapshot restaurado auditado; o git-original do backup não continha objetos utilizáveis e não foi importado. Arquivos privados/credenciais, builds, dependências e evidências não foram enviados.

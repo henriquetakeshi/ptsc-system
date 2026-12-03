@@ -2,6 +2,8 @@
 
 ## Deploy automático pela main — 03/12/2026
 
+Integração validada: PR #1 integrado na main, merge b08d29fad7de927ca8f676bae0f1a909175ecd82; a Vercel criou automaticamente dpl_E4TcMDMnzxt3ARCjXVAYd5nmTvoE, source=git/ref=main, READY em https://ptsc.joyful.com.br. Referência anterior dpl_8xCckuMHVoFFKq9N7KQNBbqzNiNP. Quatrocentos testes/32 arquivos, TypeScript, lint sem erros (um aviso preexistente) e build aprovados localmente e na Vercel. Somente main publica automaticamente; develop e demais branches não geram Preview automático. Push direto em main também publica e deve ser evitado no trabalho diário. O build remoto npm run check precisa passar antes de servir a nova revisão; uma falha mantém a versão anterior.
+
 O solicitante autorizou conectar o repositório privado henriquetakeshi/ptsc-system ao projeto Vercel existente joyful-village-ptsc-system. A política versionada permite deployments Git somente da main; develop e outras branches continuam para sincronização e testes locais, sem Preview automático. Merge ou push direto em main dispara npm run check, que verifica tipos, lint, testes e build antes da publicação. Em falha, a versão anterior continua no domínio. Projeto/equipe, variáveis, dados, cron, integrações e DNS devem ser preservados. A autorização substitui a etapa anterior limitada à CLI; CLI continua disponível para manutenção/recuperação autorizadas. Ver docs/github-workflow.md e .tmp/vercel-git para a conferência da vinculação e do pipeline.
 
 ## GitHub e duas máquinas — 03/12/2026
