@@ -8,6 +8,12 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
+## Integração automática GitHub/Vercel autorizada — 03/12/2026
+
+O solicitante autorizou conectar henriquetakeshi/ptsc-system ao projeto Vercel existente joyful-village-ptsc-system e publicar automaticamente quando main receber alterações. Essa decisão substitui a limitação da primeira etapa abaixo. Preservar projeto/equipe, variáveis, bancos, integrações, domínios e cron. A publicação usa o build remoto npm run check: tipos, lint, testes e build devem passar antes de servir a nova versão. Autorizar a integração não autoriza notificações ou operações de negócio reais para teste.
+
+vercel.json permite Git deployment somente em main: **=false e main=true; regras que coincidam com main permitem o deploy pela regra true. develop e feature branches ficam para sincronização e testes locais, sem Preview automático. Preview real ainda não é uma sandbox de dados fictícios; não copiar secrets de Production nem habilitar dados/notificações reais para demonstrar o fluxo. O servidor local foi encerrado a pedido do solicitante e deve permanecer encerrado durante esta configuração. CLI continua disponível para manutenção e recuperação autorizadas. Ver docs/github-workflow.md e CONTINUITY.md para o resultado da validação da integração.
+
 ## Migração GitHub autorizada — 03/12/2026
 
 Estado verificado: repositório privado criado/enviado; main e develop no GitHub. Quatrocentos testes e build local aprovados. Clone separado sem credenciais, com npm ci próprio, tipos e dev demonstrativo aprovados. Vercel relida sem mudança de deployment/env ou vínculo Git. Ver CONTINUITY.md para evidências e pendências; continuar em develop.
